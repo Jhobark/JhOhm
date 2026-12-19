@@ -2,6 +2,13 @@
 
 Todas las versiones notables de **JhOhm** se documentan en este archivo.
 
+## [v1.1.1] - 2026-12-18
+
+### Mejoras en el Caracterizador de MOSFET
+- **Aviso automático de inconsistencia entre tablas:** alerta cuando el parámetro `KP` obtenido de la curva de salida ($I_D\text{–}V_{DS}$) difiere en más de un 35% respecto al de la curva de transferencia ($I_D\text{–}V_{GS}$), ayudando a detectar desfases en `VGS fijo`, caída en resistencia de fuente o deriva térmica.
+- **Nuevo modo `⚖ Óptimo (Ambas curvas)`:** además del modo analítico clásico y `🎯 Óptimo (Salida)`, ahora permite optimizar `VTO`, `KP` y `LAMBDA` buscando el mejor compromiso entre transferencia y salida simultáneamente.
+- **Validación enfocada en $I_D\text{–}V_{DS}$:** se simplificó la pestaña **`📋 Validación`** para centrarse en la tabla experimental vs simulado de salida (exportable a `.csv`), manteniendo la comparación gráfica `ID vs VGS (Exp vs Sim)`.
+
 ## [v1.1.0] - 2026-12-18
 
 ### Nuevas funciones
