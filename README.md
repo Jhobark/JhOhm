@@ -53,7 +53,8 @@ Los ejecutables oficiales se publican en la sección de **[Releases](https://git
   - **`.ac` (Barrido AC / Bode)** linealizado alrededor del punto de operación con métricas automáticas de ganancia, ancho de banda y márgenes.
   - **`.step`** para barridos paramétricos.
 - **Subcircuitos y Librería IC (`📚 Librería IC`):** soporte de `.subckt` parametrizados (`PARAMS:`) editables por instancia, con bloques listos para usar (`DIV_2X`, `PUENTE_RECT`, `ESPEJO_NMOS`, `PAR_DIF_NMOS`, `INV_CMOS`, `ESPEJO_CASCODE`, `PAR_DIF_ACTIVO`, `AMP_2ETAPAS` y `LM741`).
-- **Visor de gráficas avanzado:** cursores `X1`/`X2`, evaluador de expresiones matemáticas, tabla de muestras, ventana flotante, modo **Fondo Blanco** y exportación a **PNG** y **CSV**.
+- **Caracterizador de MOSFET de laboratorio (`🧪 MOSFET Lab`):** importa tablas experimentales ($I_D\text{–}V_{GS}/V_{SG}$ e $I_D\text{–}V_{DS}/V_{SD}$ desde Excel/CSV), calcula automáticamente `VTO`, `KP` y `LAMBDA` (método analítico y ajuste óptimo), valida el margen de error en transferencia y salida con exportación a **CSV**, y guarda los transistores caracterizados en tu librería persistente para reutilizarlos en cualquier circuito.
+- **Visor de gráficas avanzado:** cursores `X1`/`X2`, botón **`⟲ Reajustar`**, evaluador de expresiones matemáticas, tabla de muestras, ventana flotante, modo **Fondo Blanco** y exportación a **PNG** y **CSV**.
 
 ---
 

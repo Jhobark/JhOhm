@@ -2,6 +2,19 @@
 
 Todas las versiones notables de **JhOhm** se documentan en este archivo.
 
+## [v1.1.0] - 2026-12-18
+
+### Nuevas funciones
+- **Caracterizador de MOSFET desde curvas de laboratorio (`🧪 MOSFET Lab`):**
+  - Permite ingresar o pegar tablas experimentales desde Excel/Sheets/CSV/Word para **NMOS y PMOS** ($I_D$ vs $V_{GS}/V_{SG}$ e $I_D$ vs $V_{DS}/V_{SD}$, con soporte para comas decimales, sufijos de ingeniería y tablas de 2 o 3 columnas con `V1`).
+  - Extrae automáticamente **`VTO` ($V_{th}$)**, **`KP`** y **`LAMBDA` ($\lambda$)** mediante el **método analítico de laboratorio** (regresión lineal de $\sqrt{I_D}$ vs $V_{GS}$ y detección automática de saturación en $I_D$ vs $V_{DS}$) o el **ajuste óptimo global** sobre la curva completa (región tríodo + saturación).
+  - Gráficas interactivas comparando datos experimentales vs modelo simulado ($\sqrt{I_D}$ vs $V_{GS}$, $I_D$ vs $V_{GS}$ e $I_D$ vs $V_{DS}$) y **tablas de validación Exp vs Sim** tanto para **transferencia** como para **salida**, exportables a **`.csv`**.
+- **Librería persistente de MOSFETs caracterizados (`⭐ Mis MOSFETs`):**
+  - Guarda los MOSFETs caracterizados en disco (Linux, Windows y Android) para colocarlos directamente en el editor esquemático, aplicarlos a un transistor existente o copiar/insertar su directiva `.model` en el Netlist SPICE.
+
+### Mejoras de interfaz
+- **Botón `⟲ Reajustar` en todas las gráficas del simulador** (Transitorio, Barrido DC, Bode AC, FFT, ventanas flotantes y Caracterizador MOSFET) y bloqueo del desplazamiento accidental al usar la rueda del ratón sobre las gráficas.
+
 ## [v1.0.0] - 2026-12-17
 
 ### Lanzamiento inicial multiplataforma
