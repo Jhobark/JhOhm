@@ -41,7 +41,7 @@ Los ejecutables oficiales se publican en la sección de **[Releases](https://git
 
 ## Características principales
 
-- **Editor esquemático visual:** lienzo con zoom/pan, deshacer/rehacer, etiquetas de nodo, guardado en formato JSON y exportación a **PNG** (con modo **Fondo Blanco** listo para informes).
+- **Editor esquemático visual:** lienzo con zoom/pan, rotación, **espejo horizontal (`⇄ Espejo`)**, deshacer/rehacer, etiquetas de nodo, voltaje (`⚡ V`) y corriente (`⚡ I`) **movibles y rotables**, guardado en formato JSON y exportación a **PNG sin recorte** con tipografía suavizada seleccionable y modo **Fondo Blanco** listo para informes.
 - **Motor SPICE de alto rendimiento:** resolución nodal modificada (MNA) dispersa en Rust con soporte para:
   - Componentes pasivos (`R`, `C`, `L`) y fuentes independientes (`DC`, `SIN`, `PULSE`).
   - Semiconductores: diodos, **MOSFET de 4 terminales** (NMOS/PMOS con efecto cuerpo, `LAMBDA` y capacitancias parásitas), **BJT** (NPN/PNP modelo Ebers-Moll) y OpAmp ideal / macromodelo `LM741`.
@@ -54,7 +54,7 @@ Los ejecutables oficiales se publican en la sección de **[Releases](https://git
   - **`.step`** para barridos paramétricos.
 - **Subcircuitos y Librería IC (`📚 Librería IC`):** soporte de `.subckt` parametrizados (`PARAMS:`) editables por instancia, con bloques listos para usar (`DIV_2X`, `PUENTE_RECT`, `ESPEJO_NMOS`, `PAR_DIF_NMOS`, `INV_CMOS`, `ESPEJO_CASCODE`, `PAR_DIF_ACTIVO`, `AMP_2ETAPAS` y `LM741`).
 - **Caracterizador de MOSFET de laboratorio (`🧪 MOSFET Lab`):** importa tablas experimentales ($I_D\text{–}V_{GS}/V_{SG}$ e $I_D\text{–}V_{DS}/V_{SD}$ desde Excel/CSV), calcula automáticamente `VTO`, `KP` y `LAMBDA` (método analítico y ajuste óptimo), valida el margen de error en transferencia y salida con exportación a **CSV**, y guarda los transistores caracterizados en tu librería persistente para reutilizarlos en cualquier circuito.
-- **Visor de gráficas avanzado:** cursores `X1`/`X2`, botón **`⟲ Reajustar`**, evaluador de expresiones matemáticas, tabla de muestras, ventana flotante, modo **Fondo Blanco** y exportación a **PNG** y **CSV**.
+- **Visor de gráficas avanzado:** cursores `X1`/`X2`, botón **`⟲ Reajustar`**, evaluador de expresiones matemáticas, tabla de muestras, ventana flotante, modo **Fondo Blanco**, título personalizado para imágenes y exportación a **PNG suavizado de alta calidad** (con tipografía seleccionable) y **CSV**.
 
 ---
 

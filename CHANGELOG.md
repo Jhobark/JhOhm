@@ -2,6 +2,17 @@
 
 Todas las versiones notables de **JhOhm** se documentan en este archivo.
 
+## [v1.2.0] - 2026-12-19
+
+### Editor esquemático
+- **Espejo horizontal de componentes (`⇄ Espejo`, teclas `H` o `X`):** permite voltear horizontalmente cualquier componente en espejo (MOSFET, BJT, OpAmp, diodos, subcircuitos IC, etc.) desde cualquier rotación previa, conservando conexiones exactas en la netlist SPICE, vista previa, exportación PNG y soporte completo de Deshacer/Rehacer.
+- **Movimiento y rotación de etiquetas:** ahora se pueden arrastrar suavemente y rotar (Horizontal ↔ Vertical con tecla `R` o botón `🔄 Rotar`) las etiquetas generadas de nodo/voltaje DC (`⚡ V`), las etiquetas de corriente DC (`⚡ I`) y las etiquetas de usuario (`Vout`, `Vin`, `Vcc`, etc., moviendo su recuadro con línea guía automática sin desconectar el pin eléctrico o volteándolas con `H`/`X`). Los ajustes se guardan en el `.json` y se reflejan fielmente en el PNG.
+
+### Exportación PNG de esquemáticos y gráficas
+- **Encuadre automático sin recorte en `PNG Esquema`:** calcula el área exacta de todos los componentes, cables, textos largos y etiquetas DC, ampliando dinámicamente la resolución (hasta `2800 × 2000`) o ajustando la escala para que circuitos grandes siempre se exporten completos y sin solapamientos.
+- **Tipografía TrueType suavizada y selector `🔤 Fuente PNG` en `⚙ Opciones ▼`:** reemplaza la fuente bitmap por defecto por renderizado suavizado con antialiasing, con 5 estilos seleccionables para esquemas y gráficas: **Moderna (Sans)**, **Técnica (Monospace)**, **Académica (Serif)**, **Negrita (Sans Bold)** y **Clásica (Pixel 5×7)**.
+- **Gráficas PNG de alta calidad (`1600 × 900`) y título editable:** curvas suavizadas con antialiasing sub-píxel y máscara de cobertura sin cortes en vértices, ejes con intervalos redondos limpios (incluyendo línea de referencia en `0` y décadas + sub-rejilla logarítmica en Bode), y campo **`Título PNG`** en la barra de cada gráfica para personalizar el encabezado superior de la imagen exportada.
+
 ## [v1.1.1] - 2026-12-18
 
 ### Mejoras en el Caracterizador de MOSFET
