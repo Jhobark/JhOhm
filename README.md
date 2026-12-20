@@ -41,7 +41,8 @@ Los ejecutables oficiales se publican en la sección de **[Releases](https://git
 
 ## Características principales
 
-- **Editor esquemático visual:** lienzo con zoom/pan, rotación, **espejo horizontal (`⇄ Espejo`)**, deshacer/rehacer, etiquetas de nodo, voltaje (`⚡ V`) y corriente (`⚡ I`) **movibles y rotables**, guardado en formato JSON y exportación a **PNG sin recorte** con tipografía suavizada seleccionable y modo **Fondo Blanco** listo para informes.
+- **Editor esquemático visual:** lienzo con zoom amplio (`0.20×–3.0×`), encaje automático (`🔍 Encajar`), modo pantalla completa (`🔲 Expandir`), rotación, **espejo horizontal (`◀▶ Espejo`)**, deshacer/rehacer, etiquetas de nodo, voltaje (`⚡ V`) y corriente (`⚡ I`) **movibles y rotables**, guardado en formato JSON y exportación a **PNG sin recorte** con tipografía suavizada seleccionable y modo **Fondo Blanco** listo para informes.
+- **Interfaz responsiva para celular, tablet y PC:** navegación enfocada por pestañas (`📐 Esquema` / `📊 Resultados`) en pantallas móviles, paneles integrados de exportación y configuración SPICE compatibles con teclado táctil, tablas desplazables horizontalmente y **adaptación automática a botones de navegación y barras del sistema en Android** (con selector manual en opciones).
 - **Motor SPICE de alto rendimiento:** resolución nodal modificada (MNA) dispersa en Rust con soporte para:
   - Componentes pasivos (`R`, `C`, `L`) y fuentes independientes (`DC`, `SIN`, `PULSE`).
   - Semiconductores: diodos, **MOSFET de 4 terminales** (NMOS/PMOS con efecto cuerpo, `LAMBDA` y capacitancias parásitas), **BJT** (NPN/PNP modelo Ebers-Moll) y OpAmp ideal / macromodelo `LM741`.
