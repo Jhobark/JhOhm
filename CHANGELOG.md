@@ -2,6 +2,23 @@
 
 Todas las versiones notables de **JhOhm** se documentan en este archivo.
 
+## [v1.3.0] - 2026-12-22
+
+### Nuevos dispositivos y editor de fuentes
+- **Diodos Zener (`BV`/`IBV`):** soporte completo de ruptura inversa en `.op`, `.dc`, `.tran` y `.ac`, estado `"Ruptura Zener"` en diagnóstico DC, símbolo Zener en lienzo y PNG, presets reales (`1N4728A` 3.3V, `1N4733A` 5.1V, `1N4742A` 12V) y nuevo ejemplo integrado **`Regulador Zener 5.1V`**.
+- **Fuentes de corriente `SIN`/`PULSE` y editor interactivo de fuentes:** soporte de ondas senoidales, pulsos (3 y 7 parámetros SPICE) y excitación AC (Bode) en fuentes de corriente y voltaje, con editor estructurado en la barra de propiedades y ventana modal `⚙ Configurar...` (accesible con doble clic).
+- **Fuentes dependientes (`VCVS`, `VCCS`, `CCCS`) y presets reales ampliados:** acceso directo desde **`⚡ Fuentes ▼`** y lista desplegable de modelos reales (Schottky, LED, Zener, `2N7000`, `BS170`, `IRF540`, `BS250`, `IRF9540`, `2N3904`, `BC547`, `TIP31C`, `2N3906`, `BC557`, `TIP32C`).
+
+### Laboratorio de caracterización (`🧪 Lab ▼`) y librerías portátiles
+- **Nuevos caracterizadores `🔌 BJT Lab` y `⚡ Diodo / Zener Lab`:** interfaz de 2 paneles con tablas editables en casillas (pegado directo desde Excel/CSV, `➕ Fila`, `◀▶ Invertir cols` y columnas calculadas en vivo), extracción de `BF`/`IS`/`VAF` (NPN/PNP) e `IS`/`N`/`BV`/`IBV`, gráficas Exp vs Sim con `⟲ Reajustar`, validación `.csv` y librerías persistentes (`libreria_bjt.json`, `libreria_diodos.json`).
+- **Empaquetar selección en Bloque IC (`📦 Empaquetar IC`):** selecciona un grupo de componentes en el lienzo para generar automáticamente un bloque `.subckt` con sus pines de frontera, editar su nombre/código, guardarlo en `📚 Librería IC` y reemplazar la selección en el esquema conservando las conexiones eléctricas (reversible con Deshacer).
+- **Exportar / Importar respaldo de librerías (`.json`, PC ↔ Android):** comparte todos tus bloques IC, MOSFETs, BJTs y Diodos personalizados en un único archivo `jhohm_librerias_backup.json` desde `⚙ Opciones ▼`, `📚 Librería IC ▼` o `🧪 Lab ▼`.
+
+### Productividad del editor y Android moderno (Android 16 / 16 KB / SAF)
+- **Selección múltiple, copiar/pegar/duplicar y sondas interactivas (`📍 Sonda`):** selección por caja (`▭ Caja`, `Shift+arrastrar`, `Ctrl+A`), `Ctrl+C`/`Ctrl+V`/`Ctrl+D`, sondas directas sobre cables y componentes, biblioteca de **9 circuitos de ejemplo**, indicador de cambios sin guardar (`*`), autoguardado con recuperación de sesión, `💾 Guardar` directo + `📝 Guardar como...` y `🕒 Circuitos recientes`.
+- **Interfaz responsiva para celular y tablet/PC:** pestañas dedicadas en celular (`📐 Esquema` / `📊 Resultados`), zoom amplio `0.20×–3.0×`, botón `🔍 Encajar`, modo `🔲 Expandir` y detección nativa de barras de sistema en Android (`WindowInsets`).
+- **Android listo para Google Play:** paquete `com.jhobar.jhohm`, `targetSdk 36` (Android 16), alineación de páginas nativa de **16 KB**, y migración completa al selector nativo de Android (**SAF**) sin permisos invasivos de almacenamiento.
+
 ## [v1.2.0] - 2026-12-19
 
 ### Editor esquemático
