@@ -2,6 +2,13 @@
 
 Todas las versiones notables de **JhOhm** se documentan en este archivo.
 
+## [v1.3.1] - 2026-12-22
+
+### Anotaciones, Modo Calco e Informe de Laboratorio (100 % offline)
+- **Anotaciones de texto libre (`📝 Texto` / tecla `T`):** agrega notas multilínea directamente sobre el esquemático con paleta de símbolos técnicos (`Ω`, `µ`, `π`, `≈`, `±`, `Δ`, `ω`, `φ`, `θ`, `√`, `²`, `∠`, `→`, `≤`, `≥`), tamaño ajustable, 7 colores adaptativos, negrita y marco opcional. Persisten en `.json`, soportan Undo/Redo, selección múltiple, copiar/pegar y exportación fiel a PNG.
+- **Modo Calco rápido 100 % offline (`🖼 Calco` / `📁 Archivo ▼ → Imagen de calco`):** carga una imagen PNG/JPG/BMP detrás de la rejilla en PC y Android (SAF) para calcar esquemáticos de guías o fotos de papel, con controles en vivo de visibilidad, opacidad, escala, rotación 90°, inversión de colores y movimiento (sin aparecer en los PNG ni en los informes exportados).
+- **Informe de laboratorio HTML / PDF (`⚙ Opciones ▼ → 📄 Informe de laboratorio (HTML / PDF)...`):** genera un documento `.html` autónomo 100 % offline listo para imprimir o guardar como PDF desde cualquier navegador, incluyendo encabezado personalizable, esquema en Fondo Blanco, lista de materiales (BOM), tabla de punto de operación `.op`, gráficas activas con métricas automáticas, observaciones y apéndice SPICE.
+
 ## [v1.3.0] - 2026-12-22
 
 ### Nuevos dispositivos y editor de fuentes
