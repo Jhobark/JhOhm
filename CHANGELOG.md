@@ -2,6 +2,26 @@
 
 Todas las versiones notables de **JhOhm** se documentan en este archivo.
 
+## [v1.4.0] - 2026-12-26
+
+### Escáner de Esquemáticos 100 % Offline (Linux, Windows y Android)
+- **Conversión Imagen → Circuito en el dispositivo:** detección automática de componentes, terminales y lectura OCR de valores mediante modelos neuronales FP16 embebidos, sin conexión a internet ni servidores externos.
+- **Revisión y edición interactiva:** recorte, rotación 90°, vista de redes/uniones/OCR, edición o añadido de símbolos y **unión manual de 2 pines (`🔗 Unir 2 pines`)** antes de insertar al lienzo o netlist SPICE.
+
+### Tutores Interactivos de Amplificadores (MOSFET y BJT)
+- **🎓 Tutor MOSFET (`📖 Solución`, `🎓 Paso a paso`, `✏ Quiz` y `🛠 Diseñar / Síntesis`):** resolución simbólico-numérica completa (Thévenin, punto Q, saturación/tríodo/corte, modelo híbrido-π, ganancia, impedancias y polos/Bode), ejercicios guiados, exportación Markdown y **Asistente de Diseño Inverso** con valores comerciales E24/E12, verificación SPICE real y carga directa al lienzo.
+- **🎓 Tutor BJT:** análisis paso a paso para 9 topologías (activa, saturación y corte), modelo híbrido-π, efecto Miller, ejercicios guiados y modo Quiz.
+- **Informe de Laboratorio HTML / PDF:** casilla opcional para anexar el desarrollo paso a paso del Tutor MOSFET/BJT con diagrama SVG híbrido-π.
+
+### Motor SPICE y Librería de Componentes
+- **Análisis de ruido espectral (`.noise`):** densidad espectral de ruido (térmico en resistores y MOSFETs, disparo en diodos y BJTs), ruido RMS integrado y desglose por componente.
+- **Temperatura de simulación (`.temp` y `.step temp`):** modelado térmico de semiconductores y barridos de temperatura.
+- **Nuevos dispositivos y bloques en `📚 Librería IC`:** acoplamiento magnético / transformadores (`K` / `TRAFO`), interruptor controlado por voltaje (`S` / `SW_CTRL`), temporizador `NE555` y reguladores lineales `LM317` y `7805`.
+
+### Interfaz móvil y mejoras generales
+- Todas las funciones (Escáner offline y Tutores MOSFET/BJT) disponibles para todos los usuarios.
+- Ventanas del Escáner, Tutores y **Acerca de JhOhm** adaptadas al área segura de Android y pantallas angostas, con enlace clicable directo al repositorio en GitHub.
+
 ## [v1.3.1] - 2026-12-22
 
 ### Anotaciones, Modo Calco e Informe de Laboratorio (100 % offline)
